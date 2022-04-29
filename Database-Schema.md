@@ -7,7 +7,7 @@
 |hashedPassword|string(30)|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* Index on email, unique: true
+Index on email, unique: true
 
 ## Songs
 |column name | data type | details  |
@@ -32,6 +32,8 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+`userId` references `Users` table
+
 ## SongsPlaylists
 |column name | data type | details  |
 |------------|-----------|----------|
@@ -40,6 +42,10 @@
 |playlistId|string(100)|not null, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+`songId` references `Songs` table
+`playlistId` references `Playlist` table
+
 
 ## Votes
 |column name | data type | details  |
@@ -50,6 +56,10 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+`userId` references `Users` table
+`songId` references `Songs` table
+
+
 ## Comments
 |column name | data type | details  |
 |------------|-----------|----------|
@@ -59,3 +69,7 @@
 |comment | text | not null, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+`userId` references `Users` table
+`songId` references `Songs` table
+
