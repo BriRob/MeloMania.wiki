@@ -82,4 +82,6 @@
 * Users/Playlists: One user has many playlists
 * Users/Comments: One user has many comments
 * Users/Votes: One user has many votes
+* Songs/Comments: One song has many comments
+* Songs/Votes: One song has many votes
 * Songs/Playlists: one song belongs to many playlists, one playlist belongs to many songs
