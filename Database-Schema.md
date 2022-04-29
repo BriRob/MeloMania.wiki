@@ -77,9 +77,9 @@
 
 ***
 
-Relationships
-Users/Songs: One user has many songs
-Users/Playlists: One user has many playlists
-Users/Comments: One user has many comments
-Users/Votes: One user has many votes
-Songs/Playlists: one song belongs to many playlists, one playlist belongs to many songs
+## Relationships
+* Users/Songs: One user has many songs
+* Users/Playlists: One user has many playlists
+* Users/Comments: One user has many comments
+* Users/Votes: One user has many votes
+* Songs/Playlists: one song belongs to many playlists, one playlist belongs to many songs
