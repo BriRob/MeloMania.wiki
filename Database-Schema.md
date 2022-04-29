@@ -19,6 +19,7 @@
 |description | text | |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+`userId` references `Users` table
 
 ## Playlists
 |column name | data type | details  |
@@ -36,7 +37,8 @@
 |id       | integer   | not null, primary key|
 |songId | integer | not null, foreign key|
 |playlistId|string(100)|not null, unique|
-
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 ## Votes
 |column name | data type | details  |
