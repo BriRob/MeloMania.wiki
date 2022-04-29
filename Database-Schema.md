@@ -18,6 +18,7 @@
 |url | string | not null|
 |title|string(100)|not null|
 |description | text | |
+|votes| integer | not null, defaultValue = 0|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
