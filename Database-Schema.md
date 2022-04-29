@@ -19,6 +19,7 @@
 |description | text | |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
 `userId` references `Users` table
 
 ## Playlists
