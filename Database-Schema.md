@@ -7,6 +7,7 @@
 |hashedPassword|string(30)|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
 Index on email, unique: true
 
 ## Songs
@@ -44,6 +45,7 @@ Index on email, unique: true
 |updated_at|datetime|not null|
 
 `songId` references `Songs` table
+
 `playlistId` references `Playlist` table
 
 
@@ -57,6 +59,7 @@ Index on email, unique: true
 |updated_at|datetime|not null|
 
 `userId` references `Users` table
+
 `songId` references `Songs` table
 
 
@@ -71,5 +74,6 @@ Index on email, unique: true
 |updated_at|datetime|not null|
 
 `userId` references `Users` table
+
 `songId` references `Songs` table
 
