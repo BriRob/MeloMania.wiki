@@ -45,7 +45,7 @@
 |updated_at|datetime|not null|
 
 * `songId` references `Songs` table
-* `playlistId` references `Playlist` table
+* `playlistId` references `Playlists` table
 
 
 ## Votes
@@ -74,3 +74,12 @@
 * `userId` references `Users` table
 * `songId` references `Songs` table
 
+
+***
+
+Relationships
+Users/Songs: One user has many songs
+Users/Playlists: One user has many playlists
+Users/Comments: One user has many comments
+Users/Votes: One user has many votes
+Songs/Playlists: one song belongs to many playlists, one playlist belongs to many songs
