@@ -29,7 +29,6 @@
 |id       | integer   | not null, primary key|
 |userId | integer | not null, foreign key|
 |title|string(100)|not null, unique|
-|imageUrl | string | not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
