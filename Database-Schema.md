@@ -8,7 +8,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-Index on email, unique: true
+* Index on email, unique: true
 
 ## Songs
 |column name | data type | details  |
@@ -21,7 +21,7 @@ Index on email, unique: true
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-`userId` references `Users` table
+* `userId` references `Users` table
 
 ## Playlists
 |column name | data type | details  |
@@ -33,7 +33,7 @@ Index on email, unique: true
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-`userId` references `Users` table
+* `userId` references `Users` table
 
 ## SongsPlaylists
 |column name | data type | details  |
@@ -44,9 +44,8 @@ Index on email, unique: true
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-`songId` references `Songs` table
-
-`playlistId` references `Playlist` table
+* `songId` references `Songs` table
+* `playlistId` references `Playlist` table
 
 
 ## Votes
@@ -58,9 +57,8 @@ Index on email, unique: true
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-`userId` references `Users` table
-
-`songId` references `Songs` table
+* `userId` references `Users` table
+* `songId` references `Songs` table
 
 
 ## Comments
@@ -73,7 +71,6 @@ Index on email, unique: true
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-`userId` references `Users` table
-
-`songId` references `Songs` table
+* `userId` references `Users` table
+* `songId` references `Songs` table
 
