@@ -40,7 +40,7 @@
 |------------|-----------|----------|
 |id       | integer   | not null, primary key|
 |songId | integer | not null, foreign key|
-|playlistId|string(100)|not null, unique|
+|playlistId|integer|not null, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
