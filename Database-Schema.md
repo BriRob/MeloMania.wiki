@@ -67,7 +67,7 @@
 |id       | integer   | not null, primary key|
 |userId | integer | not null, foreign key|
 |songId | integer | not null, foreign key|
-|comment | text | not null, foreign key|
+|comment | text | not null|
 |createdAt|datetime|not null|
 |updatedAt|datetime|not null|
 
