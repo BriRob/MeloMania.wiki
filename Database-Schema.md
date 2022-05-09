@@ -48,19 +48,6 @@
 * `playlistId` references `Playlists` table
 
 
-## Votes
-|column name | data type | details  |
-|------------|-----------|----------|
-|id       | integer   | not null, primary key|
-|userId | integer | not null, foreign key|
-|songId | integer | not null, foreign key|
-|createdAt|datetime|not null|
-|updatedAt|datetime|not null|
-
-* `userId` references `Users` table
-* `songId` references `Songs` table
-
-
 ## Comments
 |column name | data type | details  |
 |------------|-----------|----------|
@@ -81,7 +68,7 @@
 * Users/Songs: One user has many songs
 * Users/Playlists: One user has many playlists
 * Users/Comments: One user has many comments
-* Users/Votes: One user has many votes
+
 * Songs/Comments: One song has many comments
-* Songs/Votes: One song has many votes
+
 * Songs/Playlists: one song belongs to many playlists, one playlist belongs to many songs
