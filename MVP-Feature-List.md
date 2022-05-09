@@ -14,14 +14,9 @@
 
 
 ## Playlists
-* logged in users can create a playlist where they can their own custom collection of songs available on the site
+* logged in users can create a playlist where they can make their own custom collection of songs available on the site
 * the user that created the playlist can delete the playlist
 * logged in and logged out users can view and listen to any playlists available on the site
-
-## Upvote/Downvote
-* logged in and logged out users can view the total number of votes
-* logged in users can like and dislike any song available on the site
-* each song will have a counter to calculate the total number of votes
 
 
 ## Comments
